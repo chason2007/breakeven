@@ -9,12 +9,9 @@
 ![Vitest](https://img.shields.io/badge/Tested_with-Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 ![Languages](https://img.shields.io/badge/Languages-English_%7C_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-444444?style=flat-square)
 
-<!-- Add a screenshot: save it as assets/screenshot.png in this repo, then uncomment:
-![Breakeven screenshot](assets/screenshot.png)
--->
-<!-- Add the live link once deployed, then uncomment:
-**Live demo:** https://YOUR-DEPLOYMENT-URL
--->
+<img width="1618" height="845" alt="Screenshot 2026-12-07 121223" src="https://github.com/user-attachments/assets/c774938b-864d-40b9-a4eb-29d25b8ed25e" />
+
+breakeven-uae.vercel.app
 
 ## What it does
 
